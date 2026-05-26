@@ -1,0 +1,6 @@
+{
+  "name": "AnonChat",
+  "description": "Chat freely. Stay anonymous. Join fun conversations with random funny names and zero pressure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
